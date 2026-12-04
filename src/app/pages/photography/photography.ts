@@ -18,9 +18,9 @@ export class Photography {
   readonly photos: Photo[] = [
     { file: 'shirocat.jpg', title: 'My Lovely Shiro', place: 'Home' },
     { file: 'KL.jpeg', title: 'Lovely KL', place: 'Kuala Lumpur' },
-    { file: 'Masjidpatanni.jpeg', title: 'Add your title', place: 'Add the place' },
-    { file: 'CandySendai.jpeg', title: 'Add your title', place: 'Add the place' },
-    { file: 'hanagasaYamagata.jpeg', title: 'Add your title', place: 'Add the place' },
+    { file: 'Masjidpatanni.jpeg', title: 'Masjid Patanni', place: 'Pattanni, Thailand' },
+    { file: 'CandySendai.jpeg', title: 'Old School Candy Shop', place: 'Sendai' },
+    { file: 'hanagasaYamagata.jpeg', title: 'Hanagase Yamagata', place: 'yamagata' },
     { file: 'yama.jpeg', title: 'Add your title', place: 'Add the place' },
   ];
 
