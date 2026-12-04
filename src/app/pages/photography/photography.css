@@ -1,0 +1,32 @@
+.lead { margin-bottom: 2.2rem; }
+
+.gallery { columns: 2 220px; column-gap: 12px; }
+.item { break-inside: avoid; margin: 0 0 18px; }
+
+.tile {
+  display: block; width: 100%; padding: 0; border: 0; border-radius: 2px;
+  overflow: hidden; background: #f0f0f0; cursor: zoom-in; min-height: 100px;
+}
+.tile img { display: block; width: 100%; height: auto; }
+.tile:hover img { opacity: .92; }
+
+figcaption { display: flex; flex-direction: column; padding-top: .45rem; font-size: .875rem; }
+figcaption span { color: var(--muted); }
+
+/* Lightbox */
+.lightbox {
+  position: fixed; inset: 0; z-index: 50;
+  background: rgba(255, 255, 255, .97);
+  display: grid; grid-template-columns: auto 1fr auto; align-items: center;
+  gap: .5rem; padding: 1rem;
+}
+.lightbox figure { margin: 0; text-align: center; min-width: 0; }
+.lightbox img { max-width: 100%; max-height: 80vh; }
+.lightbox figcaption { align-items: center; padding-top: .8rem; color: var(--muted); }
+.nav, .close {
+  background: transparent; border: 0; color: var(--ink); cursor: pointer;
+  font-size: 2.6rem; line-height: 1; padding: .3rem .8rem;
+}
+.nav:hover, .close:hover { color: var(--muted); }
+.close { position: absolute; top: .5rem; right: .8rem; font-size: 2.2rem; }
+@media (max-width: 600px) { .nav { font-size: 2rem; padding: .2rem .4rem; } }

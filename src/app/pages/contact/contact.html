@@ -1,0 +1,20 @@
+<section class="container page">
+  <h1>Contact</h1>
+  <p class="lead">Open to internships, projects and collaboration in AI/ML and IoT.</p>
+
+  <ul class="details">
+    <li><span>Email</span><a [href]="'mailto:' + email">{{ email }}</a></li>
+    <li><span>GitHub</span><a [href]="github" target="_blank" rel="noopener">{{ github }}</a></li>
+    <li><span>LinkedIn</span><a [href]="linkedin" target="www.linkedin.com/in/najman-iqbal" rel="noopener">{{ linkedin }}</a></li>
+    <li><span>Location</span>Malaysia</li>
+  </ul>
+
+  <div class="form">
+    <h2>Send a message</h2>
+    <label for="n">Your name</label>
+    <input id="n" #senderName type="text" autocomplete="name">
+    <label for="m">Message</label>
+    <textarea id="m" #senderMsg rows="5"></textarea>
+    <button class="btn" type="button" (click)="send(senderName.value, senderMsg.value)">Send by email</button>
+  </div>
+</section>

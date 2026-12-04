@@ -1,0 +1,30 @@
+<section class="container page">
+  <h1>Photography</h1>
+  <p class="lead">Pictures I've taken. Select a photo to view it larger.</p>
+
+  <div class="gallery">
+    @for (photo of photos; track photo.file; let i = $index) {
+      <figure class="item">
+        <button type="button" class="tile" (click)="open(i)" [attr.aria-label]="'View ' + photo.title">
+          <img [src]="src(photo)" [alt]="photo.title + ', ' + photo.place" loading="lazy">
+        </button>
+        <figcaption>
+          <strong>{{ photo.title }}</strong>
+          <span>{{ photo.place }}</span>
+        </figcaption>
+      </figure>
+    }
+  </div>
+</section>
+
+@if (current(); as photo) {
+  <div class="lightbox" role="dialog" aria-modal="true" [attr.aria-label]="photo.title" (click)="close()">
+    <button type="button" class="nav prev" (click)="prev(); $event.stopPropagation()" aria-label="Previous photo">‹</button>
+    <figure (click)="$event.stopPropagation()">
+      <img [src]="src(photo)" [alt]="photo.title + ', ' + photo.place">
+      <figcaption>{{ photo.title }}, {{ photo.place }}</figcaption>
+    </figure>
+    <button type="button" class="nav next" (click)="next(); $event.stopPropagation()" aria-label="Next photo">›</button>
+    <button type="button" class="close" (click)="close()" aria-label="Close">×</button>
+  </div>
+}
