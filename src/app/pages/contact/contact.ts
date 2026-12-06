@@ -8,9 +8,9 @@ import { Component } from '@angular/core';
 })
 export class Contact {
   // TODO: replace with your real details
-  readonly email = 'your.email@example.com';
-  readonly github = 'https://github.com/<yourusername>';
-  readonly linkedin = 'https://www.linkedin.com/in/<yourprofile>';
+  readonly email = 'keiz3278@gmail.com';
+  readonly github = 'https://github.com/NajmanIQ';
+  readonly linkedin = 'https://www.linkedin.com/in/najman-iqbal';
 
   // Opens the visitor's email app with the message filled in (no backend needed)
   send(name: string, message: string): void {

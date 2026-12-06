@@ -16,12 +16,12 @@ export class Photography {
   // ADD YOUR PHOTOS HERE: one line per photo.
   // 1) Copy the image into public/photos/   2) Add a line below with the same file name.
   readonly photos: Photo[] = [
-    { file: 'shirocat.jpg', title: 'My Lovely Shiro', place: 'Home' },
+    { file: 'shirocat.jpg', title: 'My Lovely cat', place: 'Home' },
     { file: 'KL.jpeg', title: 'Lovely KL', place: 'Kuala Lumpur' },
     { file: 'Masjidpatanni.jpeg', title: 'Masjid Patanni', place: 'Pattanni, Thailand' },
     { file: 'CandySendai.jpeg', title: 'Old School Candy Shop', place: 'Sendai' },
-    { file: 'hanagasaYamagata.jpeg', title: 'Hanagase Yamagata', place: 'yamagata' },
-    { file: 'yama.jpeg', title: 'Add your title', place: 'Add the place' },
+    { file: 'hanagasaYamagata.jpeg', title: 'Hanagase Festival Yamagata', place: 'yamagata' },
+    { file: 'yama.jpeg', title: '1000 steps', place: 'Yamadera' },
   ];
 
   // No leading "/" so the path still works under the GitHub Pages base-href.
